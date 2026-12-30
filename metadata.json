@@ -1,0 +1,6 @@
+{
+  "name": "MY MONEY — Personal Finance",
+  "description": "Website pencatatan dan pengelolaan keuangan pribadi dan usaha kecil dengan tampilan 3D biru muda yang elegan, grafik interaktif, manajemen tabungan, dan penyimpanan otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
